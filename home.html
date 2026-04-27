@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+<header class="header">
+    <img class="header__logo" src="url" alt="logo-site">
+    <nav class="nav">
+        <ul class="nav__list">
+            <li class="nav__item">Всі замовлення</li>
+            <li class="nav__item">Статистика</li>
+            <li class="nav__item">Налаштування</li>
+        </ul>
+    </nav>
+    <div class="user-profile">
+        <p class="user-profile__name">Dima</p>
+        <img class="user-profile__avatar" src="url" alt="photo-profile">
+    </div>
+</header>
+<main class="dashboard">
+    <section class="order-form">
+        <h1 class="order-form__title">Нове замовлення</h1>
+        <form class="order-form__form" action="/submit-form" method="POST">
+            <input class="order-form__input" type="text" id="search" name="goods" list="goods" required>
+            <label class="order-form__label" for="search">Назва товару:</label>
+            <datalist class="order-form__datalist" id="goods">
+                <option class="order-form__item" value="Електроніка"></option>
+                <option class="order-form__item" value="Одяг"></option>
+                <option class="order-form__item" value="Продукти"></option>
+            </datalist>
+            <input class="order-form__input" type="number" id="num" name="quantity" required>
+            <label class="order-form__label" for="num">Кількість:</label>
+            <button class="order-form__button order-form__button--primary">Додати замовлення</button>
+        </form>
+    </section>
+    <section class="order-list"> 
+        <ul class="order-list__items">
+            <li class="order-list__item order-list__item--done">Телефон</li>
+            <li class="order-list__item order-list__item--processing">ПК</li>
+            <li class="order-list__item order-list__item--processing">Сумка</li>
+        </ul>
+    </section>
+</main>
+<footer class="footer">
+    <p class="footer__copyright">2026 Order Master Inc.</p>
+    <a class="footer__link">https://gemini.google.com/app?utm_source=app_launcher&utm_medium=owned&utm_campaign=base_all</a>
+</footer>
+</body>
+</html>
